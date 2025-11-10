@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sample E-Commerce</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<h1>Flazon</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#orders">Orders</a>
+<a href="#wishlist">Wishlist</a>
+<a href="#reviews">Reviews</a>
+<a href="#customercare">Customer Care</a>
+<a href="#report">Report</a>
+<a href="#register">Register</a>
+<a href="#login">Login</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section>
+<h2>Welcome to Flazon</h2>
+<p>Your one-stop shop for amazing products!</p>
+</section>
+
+<section>
+<h2>Products</h2>
+<div class="products">
+<div class="card">
+<img src="watch.png">
+<h4>Watch</h4>
+<p>$25</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="headphones.png">
+<h4>Headphones</h4>
+<p>$40</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="shoes.png">
+<h4>Shoes</h4>
+<p>$55</p>
+<button>Add to Cart</button>
+</div>
+</div>
+</section>
+
+<section>
+<h2>My Orders</h2>
+<ul class="list">
+<li>Order #101 – Watch – Delivered</li>
+<li>Order #102 – Shoes – On the way</li>
+<li>Order #103 – Headphones – Cancelled</li>
+</ul>
+</section>
+
+<section>
+<h2>My Wishlist</h2>
+<ul class="list">
+<li>Smartphone</li>
+<li>Bluetooth Speaker</li>
+<li>Fitness Band</li>
+</ul>
+</section>
+
+<section>
+<h2>Comments & Reviews</h2>
+<p>Customer: Raj</p>
+<p>"Great service and fast delivery!"</p>
+<p>Customer: Jacquline</p>
+<p>"Products were affordable and good quality."</p>
+</section>
+
+<section>
+<h2>Customer Care</h2>
+<p>For support, reach us at:</p>
+<p>Email: support@flazon.com</p>
+<p>Phone: +91 98765 43210</p>
+</section>
+
+<section>
+<h2>Report an Issue</h2>
+<form onsubmit="return reportIssue()">
+<input type="text" id="issue" placeholder="Describe your issue">
+<div id="reporterror" class="error"></div>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<section>
+<h2>Register</h2>
+<form onsubmit="return validateRegister()">
+<input type="text" id="rname" placeholder="Full Name">
+<input type="email" id="remail" placeholder="Email">
+<input type="password" id="rpass" placeholder="Password">
+<div id="rerror" class="error"></div>
+<button type="submit">Register</button>
+</form>
+</section>
+
+<section>
+<h2>Login</h2>
+<form onsubmit="return validateLogin()">
+<input type="email" id="lemail" placeholder="Email">
+<input type="password" id="lpass" placeholder="Password">
+<div id="lerror" class="error"></div>
+<button type="submit">Login</button>
+</form>
+</section>
+
+<section>
+<h2>About Us</h2>
+<p>We provide the best deals on top-quality products at affordable prices.</p>
+</section>
+
+<section>
+<h2>Contact Us</h2>
+<p>Email: support@flazon.com</p>
+<p>Phone: +91 98765 43210</p>
+</section>
+
+<footer>
+<p>&copy; 2025 Flazon. All rights reserved.</p>
+</footer>
+
+<script src="validate.js"></script>
+</body>
+</html>
